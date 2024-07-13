@@ -50,3 +50,5 @@ Wavelog is essentially a self-hosted website that serves an HTML/JavaScript fron
 **Locations** are the various places you operate from. This can be your Home QTH, a fieldday or a SOTA summit. Each of these locations have various details which are different from each other. Like a /P suffix in the station call or another SOTA reference. Each time you operate from a new location you should create a new station location and link it with the active logbook. 
 
 > To see how you set up both checkout **LINK MISSING**
+
+{!Logbook.md!}
