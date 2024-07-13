@@ -22,7 +22,9 @@ Please note that hosting Wavelog requires a solid understanding of LAMP and trou
 directory=/var/www/html
 
 git clone https://github.com/wavelog/wavelog.git $directory
+
 sudo chown -R www-data:www-data $directory
+
 sudo find $directory -type d -exec chmod 755 {} \;
 sudo find $directory -type f -exec chmod 664 {} \;
 ```
