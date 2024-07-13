@@ -45,10 +45,8 @@ Wavelog is essentially a self-hosted website that serves an HTML/JavaScript fron
 
 #### Logbooks and Locations
 
-Wavelog organizes the QSOs in **Logbooks** and **Locations**.
+**Logbooks** are designed to be container or folder where you can group one or more locations to seperate them. The entire frontend is based on the active station logbook and shows only QSOs that are stored in locations which are linked to this logbook. 
 
-<u>Logbooks</u> are designed to be container or folder where you can group one or more locations to seperate them. The entire frontend is based on the active **station logbook** and shows only QSOs that are stored in locations which are linked to this logbook. 
+**Locations** are the various places you operate from. This can be your Home QTH, a fieldday or a SOTA summit. Each of these locations have various details which are different from each other. Like a /P suffix in the station call or another SOTA reference. Each time you operate from a new location you should create a new station location and link it with the active logbook. 
 
-<u>Locations</u> are the various places you operate from. This can be your Home QTH, a fieldday or a SOTA summit. Each of these locations have various details which are different from each other. Like a /P suffix in the station call or another SOTA reference. Each time you operate from a new location you should create a new station location and link it with the active logbook. 
-
-To setup Logbooks and Locations checkout **LINK MISSING**
+> To see how you set up both checkout **LINK MISSING**
