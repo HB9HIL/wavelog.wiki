@@ -11,12 +11,26 @@ Wavelog sits on top of a web server, commonly known as [LAMP Stack](https://en.w
 
 Please note that hosting Wavelog requires a solid understanding of LAMP and troubleshooting errors. Without this knowledge, users may find it challenging to manage the interface and connected services.
 
-## Quicklinks
+---
+## Quickstart
 
-TODO: Add some links (only the most important ones. The rest is available in the sidebar)
+> There have to be PHP, a webserver and a mariaDB/MySQL database installed.
 
-### Install Guides
+```bash
+# make sure the directory exists and is empty
+# the webserver have to point to this directory
+directory=/var/www/html
 
+git clone https://github.com/wavelog/wavelog.git $directory
+sudo chown -R www-data:www-data $directory
+sudo find $directory -type d -exec chmod 755 {} \;
+sudo find $directory -type f -exec chmod 664 {} \;
+```
+Now visit the server url like `http://192.168.1.100/`
+
+For detailled instructions see: **LINK MISSING**
+
+---
 ## Basics
 
 Some very basic information and explaination what Wavelog is and how it works.
