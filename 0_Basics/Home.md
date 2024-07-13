@@ -7,7 +7,7 @@ The work on this project started at the end of 2023 as a spin-off of the well-kn
 Wavelog sits on top of a web server, commonly known as [LAMP Stack](https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29) which includes the  
 
 **L**inux operating system along with the  
-**A**pache web server, 
+**A**pache web server,  
 **M**ySQL relational database, and the  
 **P**HP language. 
 
