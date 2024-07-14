@@ -6,7 +6,7 @@ Goal: Easy to understand and quick answers
 
 
 
-- Basics
+- Home
     - How does Wavelog work. 
     - Logbook / Location System
     - History
@@ -20,22 +20,21 @@ Goal: Easy to understand and quick answers
         - OpenBSD
     - Docker
     - Windows
-
-- Migrate Cloudlog to Wavelog
-    
-- System Configuration
-    - config.php
-    - database.php
+    - Migrate Cloudlog to Wavelog
+    - Basic System Configuration
+        - config.php
+        - database.php
+    - Special Configurations
+        - Operator Dialog for Special Callsigns and Clubs
 
 - Updates
     - git
     - bash Script
     - Docker
     - Manual File-Transfer
-
-- Backup
-    - Backup in Wavelog
-    - Backup Strategies
+    - Backup
+        - Backup in Wavelog
+        - Backup Strategies
 
 - Stationsetup
     - Logbooks
@@ -118,10 +117,11 @@ Goal: Easy to understand and quick answers
 - API
     - API Keys
     - Commands
-
-- CAT / Radio-Interface
-    - WLgate
-    - CAT Control
+    - QSO
+    - Lookup
+    - CAT / Radio-Interface
+        - WLgate
+        - CAT Control
 
 
 - Third-Party Services
@@ -171,9 +171,6 @@ Goal: Easy to understand and quick answers
         - Maintenance
         - Debug
         - Demo
-
-- Special Configurations
-    - Operator Dialog for Special Callsigns and Clubs
 
 - Contributing and Developer Info
     - Basics
