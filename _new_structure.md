@@ -123,6 +123,8 @@ Goal: Easy to understand and quick answers
         - WLgate
         - CAT Control
 
+- Widgets
+    - OQRS
 
 - Third-Party Services
     - LotW
