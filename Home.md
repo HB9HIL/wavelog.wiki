@@ -1,4 +1,4 @@
-# Welcome to the Wavelog Wiki!
+# Welcome to the Wavelog Wiki! TEST
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/6da0881a-b7dd-4e30-b389-bd9108b9eb8b" width="400" />
