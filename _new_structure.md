@@ -11,7 +11,7 @@ Goal: Easy to understand and quick answers
     - Logbook / Location System
     - History
     - ...
-    
+
 - Deployment
     - Linux
         - Debian/Ubuntu
