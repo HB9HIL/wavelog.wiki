@@ -1,7 +1,7 @@
 # Welcome to the Wavelog Wiki!
-
+<p align="center">
 <img src="https://github.com/user-attachments/assets/6da0881a-b7dd-4e30-b389-bd9108b9eb8b" width="400" />
-
+</p>
 The work on this project started at the end of 2023 as a spin-off of the well-known amateur radio software Cloudlog. The four core developers – DF2ET, DJ7NT, HB9HIL and LA8AJA – who have pushed Cloudlog forward for months and years, decided to continue their work in a fork that led to Wavelog. Since its initial release on February 1, 2024, Wavelog has made tremendous progress in terms of stability and functionality. We are proud that Wavelog is developed by radio amateurs for radio amateurs, without commercial motives, but out of pure passion for the hobby. Every line of code is the result of hard work to continuously improve this piece of great code. Wavelog stands for its simplicity, powerful tools, and open-source code. As a web application, Wavelog offers the great advantage of being accessible from anywhere in the world. Whether on a professional server, rented webspace or a RaspberryPi at home, Wavelog makes it possible to manage your logbook anytime, anywhere. Try it yourself and experience improved web-based logging on your server.
 
 Wavelog sits on top of a web server, commonly known as [LAMP Stack](https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29) which includes the  
