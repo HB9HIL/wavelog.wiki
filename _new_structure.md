@@ -24,6 +24,7 @@ Goal: Easy to understand and quick answers
     - Basic System Configuration
         - config.php
         - database.php
+        - a word about wavelog.php
     - Special Configurations
         - Operator Dialog for Special Callsigns and Clubs
 
