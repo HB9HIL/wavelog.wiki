@@ -11,7 +11,7 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 
 ## Deployment / Installation
 
-* [[Linux]]
+* [Linux](https://github.com/HB9HIL/wavelog/wiki/Installation-%E2%80%90-Linux)
 * [[Docker]]
 * [[Windows]]
 * [[Basic System Configuration]]
