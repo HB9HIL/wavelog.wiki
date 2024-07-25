@@ -9,20 +9,24 @@
 ## Deployment
 
 * Linux
-  * Debian/Ubuntu
-  * RaspberryPi (DietPi)
-  * FreeBSD
-  * OpenBSD
 * Docker
 * Windows
 * Migrate Cloudlog to Wavelog
 * Basic System Configuration
 * Special Configurations
 
-## Updates
+## Administration
 
-* Methods: git, bash Script, Docker, Manual File-Transfer
-* Backup: In Wavelog, Strategies
+* Updates
+* Backups
+* User Accounts
+* Global Options
+* QSO Modes, Contests, Satellites, Themes
+* Backup
+* Update Country Files
+* Cron Manager
+* Debug Information
+* Environments
 
 ## Stationsetup
 
@@ -36,66 +40,40 @@
 
 * Dashboard
 * Logbook (Basic & Advanced)
-* Logging: Live QSO, Contesting, SimpleFLE
-* Search: Quicksearch, Advanced Search
+* Logging
+* Search
 
-## Keyboard Shortcuts
+## Usage
 
-* Quick Lookup
-* QRB Calculator
+* Keyboard Shortcuts
+    * Quick Lookup
+    * QRB Calculator
 
-## Analytics
+* Analytics
+    * Statistics
+    * Gridsquare Maps
+    * Distances Worked
+    * Days with QSOs
+    * Timeline & Timeplotter
+    * Continents
 
-* Statistics
-* Gridsquare Maps
-* Distances Worked
-* Days with QSOs
-* Timeline & Timeplotter
-* Continents
+* Awards
+    * International Awards
+    * Outdoor Activitys
+    * National Awards
 
-## Awards
+* Import/Export
 
-* International: CQ, DXCC, ITU, SIG, VUCC, WWFF
-* SOTA, POTA, IOTA
-* Regional: Canada (RAC), Germany (DOK, DL Gridmaster), Great Britain (WAB), Japan (WAJA, JCC, JA Gridmaster), Luxembourg (LX Gridmaster), Switzerland (H26/Helvetia), USA (US Counties, WAS, US Gridmaster, Fred Fish Memorial)
+* API
 
-## Import/Export
+* Widgets
+    * OQRS
 
-* ADIF, Cabrillo, DARC DCL, KML, DX Atlas Gridsquares, SOTA CSV, CFD (DARC Toplist)
+* Third-Party Services
 
-## API
+* QSL Management
 
-* API Keys
-* Commands
-* QSO & Lookup
-* CAT / Radio-Interface
-
-## Widgets
-
-* OQRS
-
-## Third-Party Services
-
-* LotW, QRZ, eQSL, Clublog, HRDlog, QO-100 DX Club
-
-## QSL Management
-
-* QSL Queue, QSL Cards, Labels and Print, OQRS
-
-## Tools
-
-* Notes, DXCluster/Bandmap, SAT Timer, Hams.at, DXCalendar, Contestcalendar
-
-## Administration
-
-* User Accounts
-* Global Options
-* QSO Modes, Contests, Satellites, Themes
-* Backup
-* Update Country Files
-* Cron Manager
-* Debug Information
-* Environments
+* Tools
 
 ## Contributing and Developer Info
 
