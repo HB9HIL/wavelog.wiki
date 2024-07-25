@@ -103,13 +103,17 @@ Let's start by using the `mysql` command to connect as the _root_ user. If your 
 
 `sudo mysql -u root -p`
 
-**Note**: The `mysql` tool has the same name in both the MySQL and MariaDB packages.
+> [!NOTE]
+> The `mysql` tool has the same name in both the MySQL and MariaDB packages.
 
 Now issue the following command to create a database for Wavelog, replacing `db_name` with a name of your choice, e.g. `wavelog`. Note this name down as you'll need it later for the Wavelog install wizard.
 
 ```sql
 CREATE DATABASE db_name;
 ```
+
+> [!TIPP]
+> If you already have a user in mysql. You don't need to create a database, as the Installer will do that for you.
 
 Next, create a user and grant it privileges on the Wavelog database. Creating a new user is optional if you already have a valid non-root user on the MySQL/MariaDB server. Remember to again replace `db_name` with the name you chose previously for the database, `user1` with the name of the user (e.g. `waveloguser`) to create and `password1` with a [real, strong password](https://www.lastpass.com/password-generator)! Keep the username and password safe as you'll need these for the Wavelog installer later.
 
@@ -122,8 +126,6 @@ QUIT
 ## 5. Run the Wavelog Installer
 
 You need to run the installer. At this point, please open `<url-to-wavelog>/install` and follow the guide.
-
-* If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Wavelog>/index.php/update/lotw_users`. This is the initial run, but we'll run this every week from cron momentarily.
 
 # Post-Install Tasks
 
