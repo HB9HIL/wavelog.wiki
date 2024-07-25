@@ -1,5 +1,7 @@
 # Overview
 
+This list gives you an overview about our big Wavelog Wiki. If you can't spot the topic you are looking for use the `Pages` area just above to search for a particular topic. For any other questions please use our [Discussions Area](https://github.com/wavelog/wavelog/discussions).
+
 ## Basics
 
 * How Wavelog Works
@@ -17,12 +19,10 @@
 
 ## Administration
 
-* Updates
-* Backups
+* Updates & Backups
 * User Accounts
 * Global Options
 * QSO Modes, Contests, Satellites, Themes
-* Backup
 * Update Country Files
 * Cron Manager
 * Debug Information
