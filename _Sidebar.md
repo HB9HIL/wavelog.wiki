@@ -9,47 +9,47 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 
 ## Deployment / Installation
 
-* [(Linux)]
-* [(Docker)]
-* [(Windows)]
-* [(Basic System Configuration)]
-* [(Special Configurations)]
+* [[Linux]]
+* [[Docker]]
+* [[Windows]]
+* [[Basic System Configuration]]
+* [[Special Configurations]]
 
-* [(Migrate Cloudlog to Wavelog)]
+* [[Migrate Cloudlog to Wavelog]]
 
 ## Administration
 
-* [(Updating Wavelog)]
-* [(Backup Strategies)]
-* [(User Accounts)]
-* [(Global Options)]
-* [(QSO Modes, Contests, Satellites, Themes)]
-* [(Cron Manager)]
-* [(Debug Information)]
-* [(Environments)]
+* [[Updating Wavelog]]
+* [[Backup Strategies]]
+* [[User Accounts]]
+* [[Global Options]]
+* [[QSO Modes, Contests, Satellites, Themes]]
+* [[Cron Manager]]
+* [[Debug Information]]
+* [[Environments]]
 
 ## Stationsetup
 
-* [(Logbooks)]
-* [(Locations)]
-* [(Public Visitor Page)]
-* [(Export Map)]
-* [(Location Quickswitcher)]
+* [[Logbooks]]
+* [[Locations]]
+* [[Public Visitor Page]]
+* [[Export Map]]
+* [[Location Quickswitcher]]
 
 ## QSOs and Logging
 
-* [(Dashboard)]
-* [(Logbook (Basic & Advanced))]
-* [(Logging)]
-* [(Search)]
+* [[Dashboard]]
+* [[Logbook (Basic & Advanced)]]
+* [[Logging]]
+* [[Search]]
 
 ## Usage
 
-* [(Keyboard Shortcuts)]
+* [[Keyboard Shortcuts]]
     * Quick Lookup
     * QRB Calculator
 
-* [(Analytics)]
+* [[Analytics]]
     * Statistics
     * Gridsquare Maps
     * Distances Worked
@@ -57,27 +57,27 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * Timeline & Timeplotter
     * Continents
 
-* [(Awards)]
+* [[Awards]]
     * International Awards
     * Outdoor Activitys
     * National Awards
 
-* [(Import/Export)]
+* [[Import/Export]]
 
-* [(API)]
+* [[API]]
 
-* [(Widgets)]
+* [[Widgets]]
     * OQRS
     * Image Widget (WLImager)
 
-* [(Third-Party Services)]
+* [[Third-Party Services]]
 
-* [(QSL Management)]
+* [[QSL Management]]
 
-* [(Tools)]
+* [[Tools]]
 
 ## Contributing and Developer Info
 
-* [(Basics)]
-* [(Translations)]
-* [(Pull Requests)]
+* [[Basics]]
+* [[Translations]]
+* [[Pull Requests]]
