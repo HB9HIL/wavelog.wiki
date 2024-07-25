@@ -14,7 +14,6 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 * [[Windows]]
 * [[Basic System Configuration]]
 * [[Special Configurations]]
-
 * [[Migrate Cloudlog to Wavelog]]
 
 ## Administration
