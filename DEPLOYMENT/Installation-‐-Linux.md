@@ -71,11 +71,14 @@ The following folders need to be writable by PHP:
 * /uploads/
 * /images/eqsl_card_images/
 
-⚠️ **Warning 1**: The following commands assume that you are using the Ubuntu/Debian default _www-data_ webserver group. You should verify this is the case - especially if you are using another distribution - and modify the commands below appropriately if it is something different.
+> [!WARNING]
+> The following commands assume that you are using the Ubuntu/Debian default _www-data_ webserver group. You should verify this is the case - especially if you are using another distribution - and modify the commands below appropriately if it is something different.
 
-⚠️ **Warning 2**: Replace `/var/www/html` in the below command with the appropriate directory if you cloned the Git repository somewhere else in the previous step!
+> [!WARNING]
+> Replace `/var/www/html` in the below command with the appropriate directory if you cloned the Git repository somewhere else in the previous step!
 
-**⚠️ Warning 3**: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are just examples used to get Wavelog up and running and are not a guide on how to achieve a secure system. You should review these permissions after installation and make appropriate changes if you determine that finer-grained access control is needed.
+> [!WARNING]
+> It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are just examples used to get Wavelog up and running and are not a guide on how to achieve a secure system. You should review these permissions after installation and make appropriate changes if you determine that finer-grained access control is needed.
 
 Set the basic permissions (work in most cases). Don't forget to adjust the directory:
 ```bash

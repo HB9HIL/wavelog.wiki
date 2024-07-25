@@ -28,6 +28,7 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 * [[Cron Manager]]
 * [[Debug Information]]
 * [[Environments]]
+* [[Error Logs]]
 
 ## Stationsetup
 
@@ -82,3 +83,4 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 * [[Basics]]
 * [[Translations]]
 * [[Pull Requests]]
+* [[Troubleshooting]]
