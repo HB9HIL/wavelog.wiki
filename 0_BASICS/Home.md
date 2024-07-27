@@ -15,14 +15,20 @@ Wavelog sits on top of a web server, commonly known as [LAMP Stack](https://en.w
 
 Please note that hosting Wavelog requires a solid understanding of LAMP and troubleshooting errors. Without this knowledge, users may find it challenging to manage the interface and connected services.
 
+> [!TIP]  
+> German/Deutsch:  
+> Für deutsche Nutzer steht ein verkürztes aber praxisorientiertes Handbuch von DG9VH zur Verfügung: [Zum Handbuch](https://wiki.dg9vh.de/_media/wavelog_nutzerhandbuch:das_wavelog_nutzerhandbuch.pdf)
+
 ---
-## Quickstart
+## Quickstart Links (LINK MISSING)
 
-> There have to be PHP, a webserver and a mariaDB/MySQL database installed.
+- Installation on Linux
 
+- Installation with Docker (docker compose)
 
+- Installation on FreeBSD / OpenBSD
 
-For detailled instructions see: **LINK MISSING**
+- Installation on a Windows Server
 
 ---
 ## Basics
