@@ -125,7 +125,7 @@ QUIT
 
 ## 5. Run the Wavelog Installer
 
-You need to run the installer. At this point, please open `<url-to-wavelog>/install` and follow the guide.
+You need to run the installer. At this point, please open `<url-to-wavelog>/install/` and follow the guide.
 
 # Post-Install Tasks
 
