@@ -4,8 +4,8 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 
 ## Basics
 
-    * [How Wavelog Works](https://github.com/HB9HIL/wavelog/wiki#how-does-wavelog-work)
-    * [Logbook / Location System](https://github.com/HB9HIL/wavelog/wiki#logbooks-and-locations)
+* [How Wavelog Works](https://github.com/HB9HIL/wavelog/wiki#how-does-wavelog-work)
+* [Logbook / Location System](https://github.com/HB9HIL/wavelog/wiki#logbooks-and-locations)
 
 ## Deployment
 
