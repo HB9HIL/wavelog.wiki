@@ -15,14 +15,14 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * [[Windows]]
     * [[Basic System Configuration]]
     * [[Special Configurations]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Configuration]]
     * [[User Settings]]
     * [[Global Options]]
     * [[config.php]]
     * [[wavelog.php]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Migrate Cloudlog to Wavelog]]
 
@@ -35,7 +35,7 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * [[Debug Information]]
     * [[Environments]]
     * [[Error Logging]]
-    * [[(more...)]]
+    * [[more...]]
 
 ## Usage
 
@@ -45,14 +45,14 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * [[Public Visitor Page]]
     * [[Export Map]]
     * [[Location Quickswitcher]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[QSOs and Logging]]
     * [[Dashboard]]
     * [[Logbook (Basic & Advanced)]]
     * [[Logging]]
     * [[Search]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Analytics]]
     * [[Statistics]]
@@ -61,28 +61,28 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * [[Days with QSOs]]
     * [[Timeline & Timeplotter]]
     * [[Continents]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Awards]]
     * [[International Awards]]
     * [[Outdoor Activitys]]
     * [[National Awards]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Import/Export]]
     * [[ADIF]]
     * [[Cabrillo]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[API]]
     * [[Radio & CAT]]
     * [[QSO Logging]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Widgets]]
     * [[OQRS Widget]]
     * [[Imager Service]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Third-Party Services]]
     * [[Logbook of the World]]
@@ -96,7 +96,7 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * [[QSL Cards]]
     * [[Label Printing]]
     * [[OQRS]]
-    * [[(more...)]]
+    * [[more...]]
 
 * [[Tools]]
 
