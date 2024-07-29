@@ -8,18 +8,21 @@ The work on this project started at the end of 2023 as a spin-off of the well-kn
 
 Wavelog sits on top of a web server, commonly known as [LAMP Stack](https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29) which includes the  
 
-**L**inux operating system along with the  
-**A**pache web server,  
-**M**ySQL relational database, and the  
-**P**HP language. 
+**L** inux operating system along with the  
+**A** pache web server,  
+**M** ySQL relational database, and the  
+**P** HP language. 
 
-Please note that hosting Wavelog requires a solid understanding of LAMP and troubleshooting errors. Without this knowledge, users may find it challenging to manage the interface and connected services.
+Please note that hosting Wavelog requires a minimum understanding of LAMP and troubleshooting errors. Without this knowledge, users may find it challenging to manage the interface and connected services.
+
+---
 
 > [!TIP]  
 > German/Deutsch:  
 > Für deutsche Nutzer steht ein verkürztes aber praxisorientiertes Handbuch von DG9VH zur Verfügung: [Zum Handbuch](https://wiki.dg9vh.de/_media/wavelog_nutzerhandbuch:das_wavelog_nutzerhandbuch.pdf)
 
 ---
+
 ## Quickstart Links (LINK MISSING)
 
 - Installation on Linux
