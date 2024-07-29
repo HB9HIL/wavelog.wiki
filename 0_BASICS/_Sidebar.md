@@ -16,34 +16,30 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 * [[Special Configurations]]  
 * [[Migrate Cloudlog to Wavelog]]
 
-## Administration
+* Administration
+    * [[Updating Wavelog]]
+    * [[Backup Strategies]]
+    * [[User Accounts]]
+    * [[User Settings]]
+    * [[Global Options]]
+    * [[QSO Modes, Contests, Satellites, Themes]]
+    * [[Cron Manager]]
+    * [[Debug Information]]
+    * [[Environments]]
+    * [[Error Logging]]
 
-* [[Updating Wavelog]]
-* [[Backup Strategies]]
-* [[User Accounts]]
-* [[Global Options]]
-* [[QSO Modes, Contests, Satellites, Themes]]
-* [[Cron Manager]]
-* [[Debug Information]]
-* [[Environments]]
-* [[Error Logs]]
+* Stationsetup
+    * [[Logbooks]]
+    * [[Locations]]
+    * [[Public Visitor Page]]
+    * [[Export Map]]
+    * [[Location Quickswitcher]]
 
-## Stationsetup
-
-* [[Logbooks]]
-* [[Locations]]
-* [[Public Visitor Page]]
-* [[Export Map]]
-* [[Location Quickswitcher]]
-
-## QSOs and Logging
-
-* [[Dashboard]]
-* [[Logbook (Basic & Advanced)]]
-* [[Logging]]
-* [[Search]]
-
-## Usage
+* QSOs and Logging
+    * [[Dashboard]]
+    * [[Logbook (Basic & Advanced)]]
+    * [[Logging]]
+    * [[Search]]
 
 * [[Keyboard Shortcuts]]
     * [[Quick Lookup]]
@@ -67,8 +63,8 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 * [[API]]
 
 * [[Widgets]]
-    * [[OQRS]]
-    * [[Imager]]
+    * [[OQRS Widget]]
+    * [[Imager Service]]
 
 * [[Third-Party Services]]
 
