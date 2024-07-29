@@ -63,14 +63,25 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * [[National Awards]]
 
 * [[Import/Export]]
+    * [[ADIF]]
+    * [[Cabrillo]]
+    * [[Other Formats]]
 
 * [[API]]
+    * [[Radio & CAT]]
+    * [[QSO Logging]]
 
 * [[Widgets]]
     * [[OQRS Widget]]
     * [[Imager Service]]
 
 * [[Third-Party Services]]
+    * [[Logbook of the World]]
+    * [[QRZ.com]]
+    * [[eQSL.cc]]
+    * [[Clublog]]
+    * [[HamQTH]]
+    * [[QO-100 DX Club]]
 
 * [[QSL Management]]
     * [[QSL Cards]]
