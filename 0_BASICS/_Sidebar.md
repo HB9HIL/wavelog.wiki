@@ -23,8 +23,7 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 
 * [[Migrate Cloudlog to Wavelog]]
 
-
-* Administration
+* [[Administration]]
     * [[Updating Wavelog]]
     * [[Backup Strategies]]
     * [[User Accounts]]
@@ -36,14 +35,14 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 
 ## Usage
 
-* Stationsetup
+* [[Stationsetup]]
     * [[Logbooks]]
     * [[Locations]]
     * [[Public Visitor Page]]
     * [[Export Map]]
     * [[Location Quickswitcher]]
 
-* QSOs and Logging
+* [[QSOs and Logging]]
     * [[Dashboard]]
     * [[Logbook (Basic & Advanced)]]
     * [[Logging]]
