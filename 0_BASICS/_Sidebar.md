@@ -4,14 +4,14 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 
 ## Basics
 
-* [How Wavelog Works](https://github.com/HB9HIL/wavelog/wiki#how-does-wavelog-work)
+    * [How Wavelog Works](https://github.com/HB9HIL/wavelog/wiki#how-does-wavelog-work)
     * [Logbook / Location System](https://github.com/HB9HIL/wavelog/wiki#logbooks-and-locations)
 
 ## Deployment
 
 * [[Installation]]
     * [Linux](https://github.com/HB9HIL/wavelog/wiki/Installation-%E2%80%90-Linux)
-    * [[Docker]]
+    * [Docker](https://github.com/HB9HIL/wavelog/wiki/Installation-%E2%80%90-Docker)
     * [[Windows]]
     * [[Basic System Configuration]]
     * [[Special Configurations]]

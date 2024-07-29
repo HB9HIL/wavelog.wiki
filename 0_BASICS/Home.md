@@ -25,9 +25,9 @@ Please note that hosting Wavelog requires a minimum understanding of LAMP and tr
 
 ## Quickstart Links (LINK MISSING)
 
-- Installation on Linux
+- [Installation on Linux](https://github.com/HB9HIL/wavelog/wiki/Installation-%E2%80%90-Linux)
 
-- Installation with Docker (docker compose)
+- [Installation with Docker (docker compose)](https://github.com/HB9HIL/wavelog/wiki/Installation-%E2%80%90-Docker)
 
 - Installation on FreeBSD / OpenBSD
 
