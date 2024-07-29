@@ -7,26 +7,34 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 * [How Wavelog Works](https://github.com/HB9HIL/wavelog/wiki#how-does-wavelog-work)
     * [Logbook / Location System](https://github.com/HB9HIL/wavelog/wiki#logbooks-and-locations)
 
-## Deployment / Installation
+## Deployment
 
-* [Linux](https://github.com/HB9HIL/wavelog/wiki/Installation-%E2%80%90-Linux)
-* [[Docker]]
-* [[Windows]]
-* [[Basic System Configuration]]
-* [[Special Configurations]]  
+* Installation
+    * [Linux](https://github.com/HB9HIL/wavelog/wiki/Installation-%E2%80%90-Linux)
+    * [[Docker]]
+    * [[Windows]]
+    * [[Basic System Configuration]]
+    * [[Special Configurations]]
+
+* Configuration
+    * [[User Settings]]
+    * [[Global Options]]
+    * [[config.php]]
+
 * [[Migrate Cloudlog to Wavelog]]
+
 
 * Administration
     * [[Updating Wavelog]]
     * [[Backup Strategies]]
     * [[User Accounts]]
-    * [[User Settings]]
-    * [[Global Options]]
     * [[QSO Modes, Contests, Satellites, Themes]]
     * [[Cron Manager]]
     * [[Debug Information]]
     * [[Environments]]
     * [[Error Logging]]
+
+## Usage
 
 * Stationsetup
     * [[Logbooks]]
@@ -40,10 +48,6 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
     * [[Logbook (Basic & Advanced)]]
     * [[Logging]]
     * [[Search]]
-
-* [[Keyboard Shortcuts]]
-    * [[Quick Lookup]]
-    * [[QRB Calculator]]
 
 * [[Analytics]]
     * [[Statistics]]
@@ -69,8 +73,13 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 * [[Third-Party Services]]
 
 * [[QSL Management]]
+    * [[QSL Cards]]
+    * [[Label Printing]]
+    * [[OQRS]]
 
 * [[Tools]]
+
+* [[Keyboard Shortcuts]]
 
 ## Contributing and Developer Info
 
