@@ -1,4 +1,4 @@
-[Go Back to the Start Page](https://github.com/wavelog/wavelog/wiki/)
+[<-- Go Back](https://github.com/wavelog/wavelog/wiki/)
 ---
 # Contributing and Developer Info
 
