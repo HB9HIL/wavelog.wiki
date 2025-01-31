@@ -17,35 +17,22 @@ This list gives you an overview about our big Wavelog Wiki. If you can't spot th
 ## Deployment
 
 * [[Installation]]
-
 * [[Configuration]]
-
 * [[Migrate Cloudlog to Wavelog]]
-
 * [[Administration]]
 
 ## Usage
 
 * [[Stationsetup]]
-
 * [[QSOs and Logging]]
-
 * [[Analytics]]
-
 * [[Awards]]
-
 * [[Import/Export]]
-
 * [[API]]
-
 * [[Widgets]]
-
 * [[Third-Party Services]]
-
 * [[QSL Management]]
-
 * [[Tools]]
-
 * [[Keyboard Shortcuts]]
 
 ## Special Topic: Clubstations and Special Callsign Events
