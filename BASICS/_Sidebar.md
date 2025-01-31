@@ -2,5 +2,5 @@
 ---
 # Basics
 
-* [How Wavelog Works](https://github.com/HB9HIL/wavelog/wiki/Basics.md#how-does-wavelog-work)
-* [Logbook / Location System](https://github.com/HB9HIL/wavelog/wiki/Basics.md#logbooks-and-locations)
+* [How Wavelog Works](https://github.com/HB9HIL/wavelog/wiki/Basics#how-does-wavelog-work)
+* [Logbook / Location System](https://github.com/HB9HIL/wavelog/wiki/Basics#logbooks-and-locations)
