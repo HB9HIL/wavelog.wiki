@@ -1,14 +1,15 @@
 Wavelog can be installed in many different ways. The easiest method is to use the Docker container, which contains all the necessary components. Alternatively, Wavelog can also be installed on a web server that uses LAMP technology (Linux, Apache, MySQL, PHP). Installing Wavelog on a Raspberry Pi is also possible.
 
-> [!IMPORTANT]  Some wise words before you start
+>[!IMPORTANT]  
+>_**Some wise words before you start**_
 > 
-> **Security**
+>**Security**
 > 
-> Wavelog is a web application that is accessible from the internet. This means that it is important to secure > the server on which Wavelog is installed. The Wavelog Development Team is not responsible for any security > breaches that may occur due to incorrect server configuration. It is the responsibility of the server > administrator to ensure that the server is secure.
+>Wavelog is a web application that is accessible from the internet. This means that it is important to secure the server on which Wavelog is installed. The Wavelog Development Team is not responsible for any security breaches that may occur due to incorrect server configuration. It is the responsibility of the server administrator to ensure that the server is secure.
 > 
-> **Backups**
+>**Backups**
 > 
-> It is important to regularly back up the database and the files on the server. This ensures that data can be > restored in the event of a server failure. The Wavelog Development Team is not responsible for any data loss > that may occur due to lack of backups.
+>It is important to regularly back up the database and the files on the server. This ensures that data can be restored in the event of a server failure. The Wavelog Development Team is not responsible for any data loss that may occur due to lack of backups.
 
 # System Requirements
 
