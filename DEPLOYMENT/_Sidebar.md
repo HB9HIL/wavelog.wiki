@@ -7,7 +7,6 @@ This section is dedicated to the deployment of Wavelog. It covers the installati
 ## Installation
 
 * [Basics about the installation](https://github.com/HB9HIL/wavelog/wiki/Installation)
-
 * [Installation with Docker (recommended)](https://github.com/HB9HIL/wavelog/wiki/Installation-Docker)
 * [Installation on a classic Linux server (LAMP)](https://github.com/HB9HIL/wavelog/wiki/Installation-Linux)
 
